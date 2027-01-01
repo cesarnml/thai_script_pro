@@ -4,10 +4,7 @@ import {
   getConsonantPresetTriggerLabel,
   type ThaiConsonantPreset,
 } from '@/data/consonants'
-import {
-  getVowelPresetTriggerLabel,
-  type ThaiVowelPreset,
-} from '@/data/vowels'
+import { getVowelPresetTriggerLabel, type ThaiVowelPreset } from '@/data/vowels'
 import { ConsonantSelectionSection } from './ConsonantSelectionSection'
 import { VowelSelectionSection } from './VowelSelectionSection'
 

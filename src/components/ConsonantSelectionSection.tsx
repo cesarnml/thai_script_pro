@@ -121,11 +121,7 @@ export function ConsonantSelectionSection({
                     : 'bg-white border-gray-200 hover:bg-gray-50'
               }`}
             >
-              <span
-                className="text-4xl leading-none"
-                translate="no"
-                lang="th"
-              >
+              <span className="text-4xl leading-none" translate="no" lang="th">
                 {consonant.char}
               </span>
             </button>
